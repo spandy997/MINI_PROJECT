@@ -1,0 +1,277 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Explore India - Travel & Tourism</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #263238;
+        }
+
+        header {
+            background: linear-gradient(120deg, #073b4c, #118ab2);
+            color: white;
+            text-align: center;
+            padding: 45px 15px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 5px;
+        }
+
+        nav {
+            background: #062f3d;
+            padding: 16px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+            border-bottom: 2px solid #ffd166;
+            padding-bottom: 5px;
+        }
+
+        .intro {
+            text-align: center;
+            padding: 25px;
+        }
+
+        .intro h2 {
+            color: #087e8b;
+        }
+
+        .places {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            padding: 20px 6%;
+        }
+
+        .card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px #ccd4dc;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 25px #9eafb9;
+        }
+
+        .card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            transition: transform 0.4s;
+        }
+
+        .card:hover img {
+            transform: scale(1.07);
+        }
+
+        .info {
+            padding: 18px;
+        }
+
+        .info h2 {
+            color: #087e8b;
+        }
+
+        .info h3 {
+            color: #d66b20;
+        }
+
+        .info p {
+            line-height: 1.6;
+        }
+
+        .book {
+            display: inline-block;
+            background: #087e8b;
+            color: white;
+            padding: 11px 16px;
+            border-radius: 6px;
+            margin-top: 8px;
+            border: none;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .book:hover {
+            background: #f08c28;
+            transform: scale(1.06);
+        }
+
+        footer {
+            background: #062f3d;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 700px) {
+            .places {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌍 EXPLORE INDIA</h1>
+    <p>Discover Beautiful Places, Food and Experiences</p>
+</header>
+
+<nav>
+    <a href="#goa">Goa</a>
+    <a href="#kerala">Kerala</a>
+    <a href="#hyderabad">Hyderabad</a>
+    <a href="#jaipur">Jaipur</a>
+    <a href="#agra">Agra</a>
+    <a href="#manali">Manali</a>
+</nav>
+
+<div class="intro">
+    <h2>Explore Amazing Destinations</h2>
+    <p>Find tourist attractions, delicious food and places to stay.</p>
+</div>
+
+<div class="places">
+
+    <!-- Goa -->
+    <div class="card" id="goa">
+        <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800" alt="Goa beach">
+        <div class="info">
+            <h2>🏖 Goa</h2>
+            <p>Enjoy beautiful beaches, water views and exciting local markets.</p>
+            <h3>📍 Tourist Spots</h3>
+            <p>Baga Beach, Calangute Beach, Fort Aguada, Anjuna Beach.</p>
+            <h3>🍽 Famous Food</h3>
+            <p>Goan Fish Curry, Bebinca, Prawn Curry and seafood.</p>
+            <h3>🏨 Where to Stay</h3>
+            <p>Calangute, Baga and Panaji.</p>
+            <button class="book">Find Hotels</button>
+        </div>
+    </div>
+
+    <!-- Kerala -->
+    <div class="card" id="kerala">
+        <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?w=800" alt="Kerala backwaters">
+        <div class="info">
+            <h2>🌴 Kerala</h2>
+            <p>Experience peaceful backwaters, green hills and beautiful nature.</p>
+            <h3>📍 Tourist Spots</h3>
+            <p>Alleppey, Munnar, Thekkady and Fort Kochi.</p>
+            <h3>🍽 Famous Food</h3>
+            <p>Appam, Puttu, Kerala Sadya, Idiyappam and Payasam.</p>
+            <h3>🏨 Where to Stay</h3>
+            <p>Alleppey backwaters and Munnar town.</p>
+            <button class="book">Find Hotels</button>
+        </div>
+    </div>
+
+    <!-- Hyderabad -->
+    <div class="card" id="hyderabad">
+        <img src="https://images.unsplash.com/photo-1572445271230-a78b5944a659?w=800" alt="Hyderabad">
+        <div class="info">
+            <h2>🏛 Hyderabad</h2>
+            <p>Explore historic monuments, shopping streets and rich culture.</p>
+            <h3>📍 Tourist Spots</h3>
+            <p>Charminar, Golconda Fort, Hussain Sagar and Salar Jung Museum.</p>
+            <h3>🍽 Famous Food</h3>
+            <p>Hyderabadi Biryani, Haleem and Double Ka Meetha.</p>
+            <h3>🏨 Where to Stay</h3>
+            <p>Abids, Banjara Hills and Lakdikapul.</p>
+            <button class="book">Find Hotels</button>
+        </div>
+    </div>
+
+    <!-- Jaipur -->
+    <div class="card" id="jaipur">
+        <img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?w=800" alt="Jaipur palace">
+        <div class="info">
+            <h2>🏰 Jaipur</h2>
+            <p>Discover royal palaces, colourful markets and traditional culture.</p>
+            <h3>📍 Tourist Spots</h3>
+            <p>Hawa Mahal, Amer Fort, City Palace and Jantar Mantar.</p>
+            <h3>🍽 Famous Food</h3>
+            <p>Dal Baati Churma, Ghewar, Pyaaz Kachori and Gatte Ki Sabzi.</p>
+            <h3>🏨 Where to Stay</h3>
+            <p>Bani Park, MI Road and the Old City.</p>
+            <button class="book">Find Hotels</button>
+        </div>
+    </div>
+
+    <!-- Agra -->
+    <div class="card" id="agra">
+        <img src="https://images.unsplash.com/photo-1564507592333-c60657eea523?w=800" alt="Taj Mahal">
+        <div class="info">
+            <h2>🕌 Agra</h2>
+            <p>Visit magnificent Mughal architecture and famous historical places.</p>
+            <h3>📍 Tourist Spots</h3>
+            <p>Taj Mahal, Agra Fort, Mehtab Bagh and Fatehpur Sikri.</p>
+            <h3>🍽 Famous Food</h3>
+            <p>Agra Petha, Bedai, Jalebi and Mughlai dishes.</p>
+            <h3>🏨 Where to Stay</h3>
+            <p>Taj East Gate Road and Fatehabad Road.</p>
+            <button class="book">Find Hotels</button>
+        </div>
+    </div>
+
+    <!-- Manali -->
+    <div class="card" id="manali">
+        <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=800" alt="Manali mountains">
+        <div class="info">
+            <h2>🏔 Manali</h2>
+            <p>Enjoy mountain views, beautiful valleys and peaceful surroundings.</p>
+            <h3>📍 Tourist Spots</h3>
+            <p>Solang Valley, Hidimba Temple, Old Manali and Vashisht.</p>
+            <h3>🍽 Famous Food</h3>
+            <p>Siddu, Dham, Madra and Babru.</p>
+            <h3>🏨 Where to Stay</h3>
+            <p>Mall Road, Old Manali and Aleo.</p>
+            <button class="book">Find Hotels</button>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <h2>Explore India 🌏</h2>
+    <p>Travel • Discover • Experience</p>
+    <p>© 2026 Explore India Tourism</p>
+</footer>
+
+</body>
+</html>
